@@ -1,0 +1,14 @@
+1. teh app releases control after swiping to more than one pane and returning back
+
+2. when pressing the keyboard in "control" mode there is a big gap between the system keyboard and the added custom buttons on top
+
+3. toolbar is stacked with back text button, alnost always invisible name and the release button and status (for the latter may be consider fab on the bottom rigght with possible extended state)
+
+4. can we display and navigate the non ai agents panes. for example yazi, nvim, lazygit, etc.
+
+5. spaces view - now we have the agents view but i wonder whether we could have a different angle divided by spaces or projects similar like the desktop app
+
+6. agents cards in the list needs visual optimizaiton  
+
+7. create / close / rename panes from phone
+
