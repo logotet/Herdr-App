@@ -4,6 +4,8 @@ Android client for the herdr terminal multiplexer. These rules apply to every AI
 human working in this repo. When a rule and the existing code disagree, the rule wins for new
 code; do not copy the old pattern.
 
+What to work on next, project status and the bridge side are in [`docs/ROADMAP.md`](docs/ROADMAP.md).
+
 ## How to work
 
 - Do what was asked and nothing else. No drive-by refactors, renames or reformatting.
